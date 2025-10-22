@@ -1,0 +1,139 @@
+// Variabile di colore principale
+$colore-principale: #16a085;
+$colore-scuro: #0e6655;
+
+// 🔹 Impostazioni di base
+body {
+  background-color: $colore-principale;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+// 🔹 Navbar
+.navbar {
+  background-color: $colore-scuro;
+  padding: 1rem;
+
+  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    &:hover {
+      color: #f1c40f;
+    }
+  }
+}
+
+// 🔹 Hero section (usata nella home e nei contatti)
+.hero {
+  background-color: $colore-principale;
+  color: white;
+  padding: 5rem 1rem;
+  text-align: center;
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+
+  p {
+    font-size: 1.2rem;
+  }
+}
+
+// 🔹 Form contatti
+form {
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+  .form-label {
+    color: white;
+  }
+
+  .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+
+    &:focus {
+      background-color: rgba(255, 255, 255, 0.2);
+      box-shadow: none;
+    }
+  }
+
+  .btn {
+    margin-top: 10px;
+    border-width: 2px;
+    font-weight: 500;
+
+    &:hover {
+      background-color: white;
+      color: $colore-scuro;
+    }
+  }
+}
+
+// 🔹 Footer
+footer {
+  background-color: $colore-scuro;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: white;
+}
+// 🔹 PAGINA CV / PERCORSO
+.card {
+  border: none;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+
+  h4 {
+    color: #f1c40f;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+// 🔹 SEZIONE PORTFOLIO
+#portfolio {
+  background-color: #0e6655;
+  color: white;
+  padding: 5rem 0;
+
+  h2 {
+    color: #f1c40f;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+
+  .card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+
+    &:hover {
+      transform: translateY(-8px);
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    h4 {
+      color: #f1c40f;
+      margin-bottom: 1rem;
+    }
+
+    .btn-outline-light:hover {
+      background-color: white;
+      color: #0e6655;
+    }
+  }
+}

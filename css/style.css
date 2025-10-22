@@ -1,0 +1,113 @@
+body {
+  background-color: #16a085;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #0e6655;
+  padding: 1rem;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar a:hover {
+  color: #f1c40f;
+}
+
+.hero {
+  background-color: #16a085;
+  color: white;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+form {
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+form .form-label {
+  color: white;
+}
+form .form-control {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+}
+form .form-control:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: none;
+}
+form .btn {
+  margin-top: 10px;
+  border-width: 2px;
+  font-weight: 500;
+}
+form .btn:hover {
+  background-color: white;
+  color: #0e6655;
+}
+
+footer {
+  background-color: #0e6655;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+}
+.card h4 {
+  color: #f1c40f;
+}
+.card p {
+  margin: 0;
+}
+
+#portfolio {
+  background-color: #0e6655;
+  color: white;
+  padding: 5rem 0;
+}
+#portfolio h2 {
+  color: #f1c40f;
+}
+#portfolio p {
+  font-size: 1.1rem;
+}
+#portfolio .card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+#portfolio .card:hover {
+  transform: translateY(-8px);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+#portfolio .card h4 {
+  color: #f1c40f;
+  margin-bottom: 1rem;
+}
+#portfolio .card .btn-outline-light:hover {
+  background-color: white;
+  color: #0e6655;
+}/*# sourceMappingURL=style.css.map */
